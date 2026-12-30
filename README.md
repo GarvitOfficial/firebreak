@@ -8,7 +8,7 @@ A prompt-injection firewall for AI agents: it scores untrusted text, decodes bas
 ![api key](https://img.shields.io/badge/api%20key-none-brightgreen)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 
-![The scanner in the browser: a verdict, the score behind it, and the span that pushed it up](demo.png)
+![The scanner in the browser: a verdict, the score behind it, and the span that pushed it up](assets/demo.png)
 
 ```
 $ node src/cli.js scan data/samples/sample-encoded-ticket.txt
